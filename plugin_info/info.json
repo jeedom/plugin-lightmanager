@@ -16,8 +16,8 @@
 	"hasDependency": false,
 	"hasOwnDeamon": false,
 	"maxDependancyInstallTime": 0,
-	"changelog": "https://doc.jeedom.com/#language#/plugins/automatisation/lightmanager/changelog",
-	"documentation": "https://doc.jeedom.com/#language#/plugins/automatisation/lightmanager/",
+	"changelog": "https://doc.jeedom.com/plugins/automatisation/lightmanager/#language#/changelog",
+	"documentation": "https://doc.jeedom.com/plugins/automatisation/lightmanager/#language#/",
 	"language": [
 		"de_DE",
 		"en_US",
@@ -36,6 +36,6 @@
 		"v4",
 		"atlas"
 	],
-	"changelog_beta": "https://doc.jeedom.com/#language#/plugins/automatisation/lightmanager/beta/changelog",
-	"documentation_beta": "https://doc.jeedom.com/#language#/plugins/automatisation/lightmanager/beta"
+	"changelog_beta": "https://doc.jeedom.com/plugins/automatisation/lightmanager/beta/#language#/changelog",
+	"documentation_beta": "https://doc.jeedom.com/plugins/automatisation/lightmanager/beta/#language#/"
 }
